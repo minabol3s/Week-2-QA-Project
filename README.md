@@ -1,226 +1,106 @@
-Week 2 – QA Testing Project
+# Week 2 – QA Testing Project
+## Bug Reporting & Regression Testing
 
-QuestGuard: Bug Reporting & Regression Testing
+**Program:** SkillMe Remote QA Internship  
+**Week:** 2  
+**Application Under Test:** SauceDemo (Swag Labs)  
+**Testing Type:** Manual Testing & Regression Testing  
 
-Program: SkillMe Remote QA Internship
-Week: 2
-Application Under Test: SauceDemo (Swag Labs)
-Testing Type: Manual Testing & Regression Testing
+---
 
-Project Overview
+## Project Overview
 
-This project focuses on identifying software defects, writing professional bug reports, evaluating severity and priority, collecting evidence, and preparing regression test scenarios.
+This project focuses on improving bug reporting skills and performing regression testing on the SauceDemo web application.
 
-The project was performed on SauceDemo to practice real-world software testing activities.
+The goal is to document identified issues clearly, assign severity and priority, collect supporting evidence, and prepare regression test scenarios to verify the application's core functionality.
 
-Application URL: https://www.saucedemo.com/
+## Application Under Test
 
-Testing Environment
+- **Application:** SauceDemo
+- **URL:** https://www.saucedemo.com/
+- **Environment:** Windows 11
+- **Browser:** Google Chrome
+- **Testing Approach:** Manual Testing
 
-Environment
+## Identified Bugs
 
-Details
+The following issues were identified during testing:
 
-Operating System
+| Bug ID | Bug Title | Severity | Priority |
+|---|---|---|---|
+| BUG-001 | Checkout accepts whitespace-only customer information | Medium | High |
+| BUG-002 | Checkout allows proceeding with an empty cart | Medium | Medium |
+| BUG-003 | Product displays an incorrect dog image | Medium | High |
+| BUG-004 | Shopping cart icon is displayed in an incorrect position | Low | Medium |
+| BUG-006 | Checkout button is displayed in an incorrect position | Low | Medium |
+| BUG-007 | Application freezes during login and navigation | High | High |
+| BUG-008 | Last Name input appears in the First Name field | Medium | High |
 
-Windows 11
+## Bug Reporting
 
-Browser
+Each bug report includes:
 
-Google Chrome
+- Bug ID
+- Bug Title
+- Environment
+- Preconditions
+- Steps to Reproduce
+- Expected Result
+- Actual Result
+- Severity
+- Priority
+- Supporting Evidence
 
-Application
+## Evidence Collection
 
-SauceDemo
+Screenshots are used to support the reported bugs and demonstrate the actual application behavior.
 
-Testing Approach
+Evidence is organized by Bug ID to make reviewing and tracking issues easier.
 
-Manual Testing
+## Regression Testing
 
-Test Management
+A regression checklist is prepared to cover important application functionality, including:
 
-Microsoft Excel
+- User Login
+- Product Display
+- Add to Cart
+- Remove from Cart
+- Shopping Cart
+- Checkout Process
+- Customer Information Validation
+- Order Overview
+- Empty Cart Validation
+- Previously Reported Bugs
 
-Evidence
+## Tools Used
 
-Screenshots
+- Google Chrome
+- Microsoft Excel
+- GitHub
+- SauceDemo
+- Manual Testing Techniques
 
-Project Objectives
+## Project Files
 
-Identify and document software defects.
+The project workbook is organized into three sheets:
 
-Write detailed bug reports.
+1. **Bug Tracker:** Contains identified bugs, severity, priority, status, and evidence references.
+2. **Regression Checklist:** Contains regression scenarios, expected results, actual results, and execution status.
+3. **Evidence:** Contains screenshots associated with reported bugs.
 
-Assign Severity and Priority independently.
+## Learning Outcomes
 
-Capture screenshots for each reported bug.
+Through this project, I practiced:
 
-Minimize reproduction steps.
+- Writing clear and actionable bug reports.
+- Distinguishing between Severity and Priority.
+- Identifying and documenting application defects.
+- Collecting evidence for reported issues.
+- Preparing regression test scenarios.
+- Understanding the importance of retesting after bug fixes.
 
-Create a regression checklist.
+## Conclusion
 
-Execute regression tests and record results.
+This project helped me improve my practical software testing skills, especially in bug reporting, defect documentation, and regression testing.
 
-Identified Bugs
-
-Bug ID
-
-Description
-
-Severity
-
-Priority
-
-BUG-001
-
-Checkout accepts whitespace-only customer information
-
-Medium
-
-High
-
-BUG-002
-
-Checkout allows proceeding with an empty cart
-
-Medium
-
-Medium
-
-BUG-003
-
-Product displays an incorrect dog image
-
-Medium
-
-High
-
-BUG-004
-
-Shopping cart icon appears in an incorrect position
-
-Low
-
-Medium
-
-BUG-006
-
-Checkout button appears in an incorrect position
-
-Low
-
-Medium
-
-BUG-007
-
-Application freezes during login and navigation
-
-High
-
-High
-
-BUG-008
-
-Last Name input appears in the First Name field
-
-Medium
-
-High
-
-Bug Reporting
-
-Each bug report contains:
-
-Bug ID and Title
-
-Environment
-
-Preconditions
-
-Steps to Reproduce
-
-Expected Result
-
-Actual Result
-
-Severity
-
-Priority
-
-Evidence
-
-Status
-
-Evidence Collection
-
-Screenshots are collected and organized to support the reported defects.
-
-Repro Minimization
-
-The highest-priority bugs are selected to create short and reliable reproduction steps.
-
-Regression Checklist
-
-The regression checklist covers 8–10 scenarios, including:
-
-Login
-
-Product Listing
-
-Product Images
-
-Add to Cart
-
-Shopping Cart
-
-Checkout
-
-Customer Information Validation
-
-Checkout Overview
-
-Order Completion
-
-Tools Used
-
-Google Chrome
-
-Chrome Developer Tools
-
-Microsoft Excel
-
-GitHub
-
-Project Files
-
-Week-2-QA-Report.xlsx
-
-This workbook contains three sheets:
-
-Bug Tracker
-
-Regression Checklist
-
-Evidence
-
-Learning Outcomes
-
-Bug Reporting
-
-Severity and Priority Assessment
-
-Evidence Collection
-
-Repro Minimization
-
-Regression Testing
-
-Functional Testing
-
-Test Documentation
-
-Conclusion
-
-This project improved my practical understanding of software testing, defect documentation, and regression testing.
-
-Part of my journey toward becoming a Software QA Tester.
+**Project completed as part of the SkillMe Remote QA Internship – Week 2.**
