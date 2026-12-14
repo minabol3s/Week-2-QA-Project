@@ -1,0 +1,62 @@
+# Week 2 – Software Testing QA Project
+
+## Project Overview
+This project is part of my remote QA internship at SkillMe. It focuses on documenting software defects, evaluating their impact, and preparing regression tests to verify application stability.
+
+The application under test is **SauceDemo (Swag Labs)**.
+
+**Website:** https://www.saucedemo.com/
+
+## Project Objectives
+- Write clear and detailed bug reports.
+- Identify and document software defects.
+- Evaluate Severity and Priority independently.
+- Capture screenshots as bug evidence.
+- Minimize reproduction steps for critical bugs.
+- Create a regression checklist to verify important application functionalities.
+
+## Testing Environment
+- **Operating System:** Windows 11
+- **Browser:** Google Chrome
+- **Application:** SauceDemo
+- **Testing Type:** Manual Testing
+- **Testing Approach:** Functional Testing and Regression Testing
+
+## Project Deliverables
+
+### 1. Bug Tracker
+A collection of documented bugs including:
+- Bug ID and Title
+- Environment and Preconditions
+- Steps to Reproduce
+- Expected and Actual Results
+- Severity and Priority
+- Evidence and Status
+
+### 2. Evidence
+Screenshots documenting the identified issues.
+
+### 3. Repro Minimization
+Simplified reproduction steps for the highest-priority bugs.
+
+### 4. Regression Checklist
+A checklist containing 8–10 test scenarios covering the core application flow and previously identified defects.
+
+## Bug Severity and Priority
+Each reported defect is evaluated based on:
+- **Severity:** The impact of the defect on application functionality.
+- **Priority:** How urgently the defect should be fixed.
+
+## Testing Results
+All identified defects and regression test results are documented in the Excel workbook.
+
+## Tools Used
+- Google Chrome
+- Browser Developer Tools
+- Microsoft Excel
+- GitHub
+
+## Conclusion
+This project helped me improve my practical skills in bug reporting, defect analysis, evidence collection, and regression testing.
+
+**Project completed as part of the SkillMe Remote QA Internship – Week 2.**
